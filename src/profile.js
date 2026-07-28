@@ -11,8 +11,8 @@ export const profile = {
     "A hands-on technology professional focused on cloud infrastructure, automation, and continuous learning. I care about resilient systems, clear documentation, and leaving every platform better than I found it.",
   links: {
     github: "https://github.com/",
-    linkedin: "https://www.linkedin.com/",
-    credly: "https://www.credly.com/",
+    linkedin: "https://www.linkedin.com/in/rahulkhanna1086",
+    credly: "https://www.credly.com/users/rahulkhanna",
   },
   stats: [
     { value: "8+", label: "Projects shipped" },
