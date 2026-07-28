@@ -91,6 +91,12 @@ h1 em, .contact h2 em { font-family:var(--serif); font-weight:500; color:#526b5c
 .timeline-content > p { max-width:650px; color:var(--muted); line-height:1.7; }
 .highlights { display:flex; flex-wrap:wrap; gap:18px; margin-top:23px; }
 .highlights span { display:flex; align-items:center; gap:6px; font-size:11px; }
+.education-card { margin-top:34px; border:1px solid var(--line); padding:30px; display:grid; grid-template-columns:180px 1fr auto; align-items:center; gap:30px; background:rgba(255,255,255,.4); }
+.education-card .eyebrow { margin:0; }
+.education-card h3 { margin:0 0 6px; font-size:22px; font-weight:500; }
+.education-card p { margin:0; color:var(--muted); font-size:13px; }
+.education-card > div:last-child { display:flex; flex-direction:column; align-items:flex-end; gap:7px; font-size:12px; }
+.education-card span { color:var(--muted); }
 .credentials { background:var(--paper); }
 .credential-layout { display:grid; grid-template-columns:1.2fr .8fr; gap:25px; margin-top:60px; }
 .cert-grid { display:grid; grid-template-columns:1fr 1fr; gap:14px; }
@@ -112,8 +118,14 @@ h1 em, .contact h2 em { font-family:var(--serif); font-weight:500; color:#526b5c
 .learning-item { padding-top:34px; }
 .learning-item > div:first-child { display:flex; justify-content:space-between; gap:15px; font-size:12px; }
 .learning-item span { color:var(--muted); font-size:10px; }
+.learning-item > p { color:var(--muted); font-size:10px; margin:8px 0 0; }
+.learning-status { border:1px solid var(--line); padding:4px 7px; text-transform:uppercase; letter-spacing:.08em; white-space:nowrap; }
 .progress { height:3px; background:#d8d5cc; margin-top:13px; }
 .progress i { display:block; height:100%; background:var(--ink); }
+.achievement-list { margin-top:35px; padding-top:28px; border-top:1px solid var(--line); display:flex; flex-direction:column; gap:13px; }
+.achievement-list > p { margin:0 0 4px; font-size:10px; color:var(--muted); text-transform:uppercase; letter-spacing:.12em; }
+.achievement-list span { display:flex; align-items:flex-start; gap:7px; color:var(--ink); line-height:1.45; }
+.achievement-list svg { flex:0 0 auto; margin-top:2px; }
 .contact { background:var(--lime); }
 .contact-row { display:grid; grid-template-columns:1.25fr .75fr; gap:80px; align-items:end; }
 .contact h2 { font-size:clamp(48px,6vw,82px); line-height:1; letter-spacing:-.06em; margin:0; font-weight:500; }
@@ -146,6 +158,8 @@ footer a { display:flex; gap:4px; align-items:center; }
   .timeline-item { grid-template-columns:50px 1fr; }
   .period { grid-column:2; margin-top:-22px; }
   .timeline-content { grid-column:2; }
+  .education-card { grid-template-columns:1fr; }
+  .education-card > div:last-child { align-items:flex-start; }
   .cert-grid { grid-template-columns:1fr; }
   .credly-card { grid-column:auto; }
   footer { padding:35px 24px; flex-direction:column; gap:22px; align-items:flex-start; }

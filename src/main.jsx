@@ -126,7 +126,7 @@ export default function App() {
         <section className="experience section-pad" id="experience">
           <SectionTitle eyebrow="03 / Experience" title="The road so far." />
           <div className="timeline">
-            {profile.experience.map((item, i) => (
+              {profile.experience.map((item, i) => (
               <article className="timeline-item reveal" key={`${item.company}-${item.period}`}>
                 <div className="timeline-marker"><span>{String(i + 1).padStart(2, "0")}</span></div>
                 <p className="period">{item.period}</p>
@@ -137,7 +137,18 @@ export default function App() {
                   <div className="highlights">{item.highlights.map((h) => <span key={h}><Check size={13} />{h}</span>)}</div>
                 </div>
               </article>
-            ))}
+              ))}
+          </div>
+          <div className="education-card reveal">
+            <p className="eyebrow">Education</p>
+            <div>
+              <h3>{profile.education.degree}</h3>
+              <p>{profile.education.field}</p>
+            </div>
+            <div>
+              <strong>{profile.education.institution}</strong>
+              <span>{profile.education.year}</span>
+            </div>
           </div>
         </section>
 
@@ -160,10 +171,16 @@ export default function App() {
               <div className="learning-title"><Sparkles size={20} /><div><p>Now exploring</p><h3>Learning in public</h3></div></div>
               {profile.learning.map((item) => (
                 <div className="learning-item" key={item.topic}>
-                  <div><strong>{item.topic}</strong><span>{item.source}</span></div>
-                  <div className="progress"><i style={{ width: `${item.progress}%` }} /></div>
+                  <div><strong>{item.topic}</strong><span className="learning-status">{item.status}</span></div>
+                  <p>{item.source}</p>
                 </div>
               ))}
+              <div className="achievement-list">
+                <p>Career highlights</p>
+                {profile.achievements.map((item) => (
+                  <span key={item}><Check size={13} />{item}</span>
+                ))}
+              </div>
             </div>
           </div>
         </section>
