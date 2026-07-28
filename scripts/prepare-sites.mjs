@@ -1,8 +1,15 @@
-import { copyFileSync, existsSync, mkdirSync } from "node:fs";
+import { copyFileSync, mkdirSync, writeFileSync } from "node:fs";
 
 mkdirSync("dist/.openai", { recursive: true });
 copyFileSync(".openai/hosting.json", "dist/.openai/hosting.json");
 
-if (!existsSync("dist/server/index.js") && existsSync("dist/server/entry.js")) {
-  copyFileSync("dist/server/entry.js", "dist/server/index.js");
-}
+mkdirSync("dist/server", { recursive: true });
+writeFileSync(
+  "dist/server/index.js",
+  `export default {
+  async fetch(request, env) {
+    return env.ASSETS.fetch(request);
+  }
+};
+`
+);

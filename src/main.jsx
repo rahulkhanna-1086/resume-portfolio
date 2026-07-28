@@ -1,9 +1,11 @@
 import React, { useEffect, useState } from "react";
+import { createRoot } from "react-dom/client";
 import {
   ArrowDown, ArrowUpRight, Award, Check, ChevronRight, Github,
   Linkedin, Mail, MapPin, Menu, ShieldCheck, Sparkles, X
 } from "lucide-react";
-import { profile } from "../src/profile";
+import { profile } from "./profile";
+import "./styles.css";
 
 const SectionTitle = ({ eyebrow, title, aside }) => (
   <div className="section-heading">
@@ -188,3 +190,5 @@ export default function App() {
     </>
   );
 }
+
+createRoot(document.getElementById("root")).render(<App />);

@@ -4,19 +4,17 @@
   "version": "1.0.0",
   "type": "module",
   "scripts": {
-    "dev": "vinext dev",
-    "build": "vinext build && node scripts/prepare-sites.mjs",
-    "start": "vinext start"
+    "dev": "vite",
+    "build": "vite build && node scripts/prepare-sites.mjs",
+    "preview": "vite preview"
   },
   "dependencies": {
     "lucide-react": "^0.468.0",
     "react": "^19.2.0",
-    "react-dom": "^19.2.0",
-    "vinext": "0.1.8"
+    "react-dom": "^19.2.0"
   },
   "devDependencies": {
     "@vitejs/plugin-react": "^6.0.4",
-    "vite": "npm:@voidzero-dev/vite-plus-core@0.2.1",
-    "vite-plus": "0.2.1"
+    "vite": "^8.1.5"
   }
 }
