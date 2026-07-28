@@ -1,11 +1,9 @@
 import React, { useEffect, useState } from "react";
-import { createRoot } from "react-dom/client";
 import {
   ArrowDown, ArrowUpRight, Award, Check, ChevronRight, Github,
   Linkedin, Mail, MapPin, Menu, ShieldCheck, Sparkles, X
 } from "lucide-react";
-import { profile } from "./profile";
-import "./styles.css";
+import { profile } from "../src/profile";
 
 const SectionTitle = ({ eyebrow, title, aside }) => (
   <div className="section-heading">
@@ -23,7 +21,7 @@ const ExternalLink = ({ href, children, className = "" }) => (
   </a>
 );
 
-function App() {
+export default function App() {
   const [menuOpen, setMenuOpen] = useState(false);
   const [copied, setCopied] = useState(false);
 
@@ -190,5 +188,3 @@ function App() {
     </>
   );
 }
-
-createRoot(document.getElementById("root")).render(<App />);
